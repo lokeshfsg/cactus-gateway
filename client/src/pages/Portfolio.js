@@ -324,7 +324,7 @@ const Portfolio = () => {
       </section>
     </div>
   );
-}, []);
+}, []); 
 
 export default Portfolio;
 
