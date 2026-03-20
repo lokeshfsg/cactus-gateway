@@ -63,7 +63,7 @@ const Portfolio = () => {
       technologies: ['React', 'Node.js', 'MongoDB', 'AWS'],
       liveUrl: '#',
     },
-  ];
+  ], []);
 
   useEffect(() => {
     const fetchProjects = async () => {
@@ -80,7 +80,7 @@ const Portfolio = () => {
       }
     };
     fetchProjects();
-  }, [defaultProjects]);
+  }, []);
 
   const filters = ['All', 'Website', 'MERN', 'E-Commerce'];
 
@@ -324,7 +324,6 @@ const Portfolio = () => {
       </section>
     </div>
   );
-}, []); 
+};
 
 export default Portfolio;
-
