@@ -80,7 +80,7 @@ const Portfolio = () => {
       }
     };
     fetchProjects();
-  }, []);
+  }, [defaultProjects]); // eslint-disable-next-line react-hooks/exhaustive-deps
 
   const filters = ['All', 'Website', 'MERN', 'E-Commerce'];
 
