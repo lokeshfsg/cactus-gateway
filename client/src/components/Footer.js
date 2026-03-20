@@ -7,10 +7,10 @@ const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   const socialLinks = [
-    { icon: Github, href: '#', label: 'GitHub' },
-    { icon: Twitter, href: '#', label: 'Twitter' },
-    { icon: Linkedin, href: '#', label: 'LinkedIn' },
-    { icon: Instagram, href: '#', label: 'Instagram' },
+    { icon: Github, href: 'https://github.com/lokeshfsg', label: 'GitHub' },
+    { icon: Twitter, href: 'https://twitter.com/lokeshfsg', label: 'Twitter' },
+    { icon: Linkedin, href: 'https://linkedin.com/in/lokeshfsg', label: 'LinkedIn' },
+    { icon: Instagram, href: 'https://instagram.com/lokeshfsg', label: 'Instagram' },
   ];
 
   const quickLinks = [
@@ -133,9 +133,9 @@ const Footer = () => {
             <p className="text-gray-400 text-sm">
               © {currentYear} Cactus Gateway. All rights reserved.
             </p>
-            <div className="flex gap-6 text-sm">
-              <a href="#" className="text-gray-400 hover:text-cactus-green transition-colors">Privacy Policy</a>
-              <a href="#" className="text-gray-400 hover:text-cactus-green transition-colors">Terms of Service</a>
+  <div className="flex gap-6 text-sm">
+              <a href="/privacy" className="text-gray-400 hover:text-cactus-green transition-colors">Privacy Policy</a>
+              <a href="/terms" className="text-gray-400 hover:text-cactus-green transition-colors">Terms of Service</a>
             </div>
           </div>
         </div>

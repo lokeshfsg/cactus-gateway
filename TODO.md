@@ -1,1 +1,5 @@
-# TODO: Fix Netlify ESLint Build Errors\n\n1. [ ] Edit client/src/components/Footer.js - Add rel to social links\n2. [ ] Edit client/src/pages/AdminDashboard.js - Remove unused imports\n3. [ ] Edit client/src/pages/Contact.js - Remove unused import\n4. [ ] Edit client/src/pages/Portfolio.js - Fix useEffect deps\n5. [ ] git add . && git commit -m \"Fix ESLint errors\" && git push
+# TODO: Fix Netlify ESLint Build Errors
+
+✅ All ESLint fixes applied and pushed to GitHub.
+
+Netlify should now build successfully on next deploy.

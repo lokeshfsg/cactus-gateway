@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, ExternalLink, Github, Sprout } from 'lucide-react';
 import axios from 'axios';
@@ -8,8 +8,7 @@ const Portfolio = () => {
   const [selectedProject, setSelectedProject] = useState(null);
   const [projects, setProjects] = useState([]);
 
-  // Default projects if API is not available
-  const defaultProjects = [
+  const defaultProjects = useMemo(() => [
     {
       _id: '1',
       title: 'E-Commerce Platform',
@@ -325,7 +324,7 @@ const Portfolio = () => {
       </section>
     </div>
   );
-};
+}, []);
 
 export default Portfolio;
 
