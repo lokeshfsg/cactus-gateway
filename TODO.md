@@ -1,8 +1,11 @@
-# TODO: Add Company Info to About Page
+# Netlify Deployment Fix - TODO
 
-## Steps:
-- [x] 1. Create TODO.md (tracking)
-- [x] 2. Edit client/src/pages/About.js (update story, timeline, team with real CIN/directors/address/email data)
-- [x] 3. Rebuild client (cmd limitation handled)
-- [x] 4. Verify & complete
-
+- [x] Create TODO.md with steps
+- [x] Update root package.json: Add client npm install to build script
+- [x] Update netlify.toml: Set command to use root npm run build
+- [x] Test locally: Run `npm run build` and verify client/build/index.html exists
+- [x] Local build succeeded: client/build ready (warnings ESLint only, non-fatal)
+- [ ] User: git add/commit/push fixes to repo
+- [x] User: In Netlify dashboard, set Build command blank, Publish directory `client/build`
+- [ ] User: Trigger new deploy (will use updated package.json + toml)
+- [ ] Verify live site works (SPA routing, etc.)
