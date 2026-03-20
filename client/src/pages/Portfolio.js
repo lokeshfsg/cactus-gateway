@@ -81,7 +81,7 @@ const Portfolio = () => {
       }
     };
     fetchProjects();
-  }, []);
+  }, [defaultProjects]);
 
   const filters = ['All', 'Website', 'MERN', 'E-Commerce'];
 

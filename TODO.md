@@ -1,11 +1,1 @@
-# Netlify Deployment Fix - TODO
-
-- [x] Create TODO.md with steps
-- [x] Update root package.json: Add client npm install to build script
-- [x] Update netlify.toml: Set command to use root npm run build
-- [x] Test locally: Run `npm run build` and verify client/build/index.html exists
-- [x] Local build succeeded: client/build ready (warnings ESLint only, non-fatal)
-- [ ] User: git add/commit/push fixes to repo
-- [x] User: In Netlify dashboard, set Build command blank, Publish directory `client/build`
-- [ ] User: Trigger new deploy (will use updated package.json + toml)
-- [ ] Verify live site works (SPA routing, etc.)
+# TODO: Fix Netlify ESLint Build Errors\n\n1. [ ] Edit client/src/components/Footer.js - Add rel to social links\n2. [ ] Edit client/src/pages/AdminDashboard.js - Remove unused imports\n3. [ ] Edit client/src/pages/Contact.js - Remove unused import\n4. [ ] Edit client/src/pages/Portfolio.js - Fix useEffect deps\n5. [ ] git add . && git commit -m \"Fix ESLint errors\" && git push

@@ -1,11 +1,9 @@
 import React, { useState, useEffect } from 'react';
-import { useNavigate, Link } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
-  Cactus, 
   MessageSquare, 
   Briefcase, 
-  LayoutDashboard, 
   LogOut,
   Plus,
   Trash2,
@@ -14,8 +12,7 @@ import {
   Loader2,
   Mail,
   Phone,
-  Calendar,
-  ExternalLink
+  Calendar
 } from 'lucide-react';
 import axios from 'axios';
 

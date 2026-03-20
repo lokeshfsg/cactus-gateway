@@ -60,6 +60,7 @@ const Footer = () => {
                 <motion.a
                   key={social.label}
                   href={social.href}
+                  rel="noopener noreferrer"
                   whileHover={{ y: -3, scale: 1.1 }}
                   className="w-10 h-10 rounded-lg bg-glass border border-glass-border flex items-center justify-center text-gray-400 hover:text-cactus-green hover:border-cactus-green/50 transition-all"
                 >

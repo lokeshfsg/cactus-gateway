@@ -5,7 +5,6 @@ import {
   Phone, 
   MapPin, 
   Send, 
-  Cactus,
   Github,
   Twitter,
   Linkedin,
